@@ -1,0 +1,4 @@
+﻿  systemcomponents.cpp
+D:\Visual Studio projects\library lol\library lol\src\systemcomponents.cpp(26,35): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+D:\Visual Studio projects\library lol\library lol\src\systemcomponents.cpp(37,16): warning C4244: 'initializing': conversion from 'time_t' to 'int', possible loss of data
+  library lol.vcxproj -> D:\Visual Studio projects\library lol\x64\Debug\library lol.exe

@@ -1,0 +1,11 @@
+D:\Visual Studio projects\library lol\library lol\include\ImGui\imgui.cpp;D:\Visual Studio projects\library lol\library lol\x64\Debug\imgui.obj
+D:\Visual Studio projects\library lol\library lol\include\ImGui\imgui_demo.cpp;D:\Visual Studio projects\library lol\library lol\x64\Debug\imgui_demo.obj
+D:\Visual Studio projects\library lol\library lol\include\ImGui\imgui_draw.cpp;D:\Visual Studio projects\library lol\library lol\x64\Debug\imgui_draw.obj
+D:\Visual Studio projects\library lol\library lol\include\ImGui\imgui_impl_glfw.cpp;D:\Visual Studio projects\library lol\library lol\x64\Debug\imgui_impl_glfw.obj
+D:\Visual Studio projects\library lol\library lol\include\ImGui\imgui_impl_opengl3.cpp;D:\Visual Studio projects\library lol\library lol\x64\Debug\imgui_impl_opengl3.obj
+D:\Visual Studio projects\library lol\library lol\include\ImGui\imgui_stdlib.cpp;D:\Visual Studio projects\library lol\library lol\x64\Debug\imgui_stdlib.obj
+D:\Visual Studio projects\library lol\library lol\include\ImGui\imgui_tables.cpp;D:\Visual Studio projects\library lol\library lol\x64\Debug\imgui_tables.obj
+D:\Visual Studio projects\library lol\library lol\include\ImGui\imgui_widgets.cpp;D:\Visual Studio projects\library lol\library lol\x64\Debug\imgui_widgets.obj
+D:\Visual Studio projects\library lol\library lol\src\glad.c;D:\Visual Studio projects\library lol\library lol\x64\Debug\glad.obj
+D:\Visual Studio projects\library lol\library lol\src\main.cpp;D:\Visual Studio projects\library lol\library lol\x64\Debug\main.obj
+D:\Visual Studio projects\library lol\library lol\src\systemcomponents.cpp;D:\Visual Studio projects\library lol\library lol\x64\Debug\systemcomponents.obj
